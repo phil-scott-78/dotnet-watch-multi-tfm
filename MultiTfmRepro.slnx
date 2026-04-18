@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="RazorLib/RazorLib.csproj" />
-  <Project Path="RazorLib2/RazorLib2.csproj" />
-  <Project Path="WebApp/WebApp.csproj" />
+  <Project Path="ClassLib/ClassLib.csproj" />
+  <Project Path="ClassLib2/ClassLib2.csproj" />
+  <Project Path="ConsoleApp/ConsoleApp.csproj" />
 </Solution>

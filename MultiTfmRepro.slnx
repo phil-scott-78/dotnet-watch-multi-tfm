@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RazorLib/RazorLib.csproj" />
+  <Project Path="RazorLib2/RazorLib2.csproj" />
+  <Project Path="WebApp/WebApp.csproj" />
+</Solution>
